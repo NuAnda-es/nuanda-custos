@@ -134,7 +134,14 @@ No. El desenvolupa NuAnda i funciona amb l'Outlook. Microsoft i Outlook són mar
 
 ## Novetats
 
-**Versió actual: 0.3.7.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+**Versió actual: 0.3.8.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 0.3.8
+
+- Avís «Probable correu brossa», separat del risc de frau i amb els motius.
+- Els butlletins que compleixen les normes no es marquen com a correu brossa.
+- Amb «No és brossa», Custos deixa d’avisar sobre aquest remitent. La llista és a la configuració.
+- Outlook per a Windows: un botó mou el missatge a la carpeta de correu brossa.
 
 ### 0.3.7
 

@@ -134,7 +134,14 @@ No. Lo desarrolla NuAnda y funciona con Outlook. Microsoft y Outlook son marcas 
 
 ## Novedades
 
-**Versión actual: 0.3.7.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+**Versión actual: 0.3.8.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+
+### 0.3.8
+
+- Aviso «Probable spam», separado del riesgo de fraude y con los motivos.
+- Los boletines que cumplen las normas no se marcan como spam.
+- Con «No es spam», Custos deja de avisar sobre ese remitente. La lista está en los ajustes.
+- Outlook para Windows: un botón mueve el mensaje a la carpeta de correo no deseado.
 
 ### 0.3.7
 

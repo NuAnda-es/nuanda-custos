@@ -1,5 +1,12 @@
 # Novetats de NuAnda Custos
 
+## 0.3.8
+
+- Avís «Probable correu brossa», separat del risc de frau i amb els motius.
+- Els butlletins que compleixen les normes no es marquen com a correu brossa.
+- Amb «No és brossa», Custos deixa d’avisar sobre aquest remitent. La llista és a la configuració.
+- Outlook per a Windows: un botó mou el missatge a la carpeta de correu brossa.
+
 ## 0.3.7
 
 - Custos s’actualitza des del mateix programa: t’avisa quan hi ha una versió nova i la instal·la quan tu li ho dius. Si tens la 0.3.0, instal·la aquesta versió a mà per última vegada.

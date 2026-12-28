@@ -1,5 +1,12 @@
 # Novità di NuAnda Custos
 
+## 0.3.8
+
+- Avviso «Probabile spam», separato dal rischio di frode e con i motivi.
+- Le newsletter in regola non vengono segnalate come spam.
+- Con «Non è spam» Custos non segnala più quel mittente. L’elenco è nelle impostazioni.
+- Outlook per Windows: un pulsante sposta il messaggio nella posta indesiderata.
+
 ## 0.3.7
 
 - Custos si aggiorna dal programma: ti avvisa quando c’è una versione nuova e la installa quando glielo dici tu. Se hai la 0.3.0, installa questa versione a mano per l’ultima volta.

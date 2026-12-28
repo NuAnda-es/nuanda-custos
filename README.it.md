@@ -134,7 +134,14 @@ No. Lo sviluppa NuAnda e funziona con Outlook. Microsoft e Outlook sono marchi d
 
 ## Novità
 
-**Versione attuale: 0.3.7.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+**Versione attuale: 0.3.8.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+
+### 0.3.8
+
+- Avviso «Probabile spam», separato dal rischio di frode e con i motivi.
+- Le newsletter in regola non vengono segnalate come spam.
+- Con «Non è spam» Custos non segnala più quel mittente. L’elenco è nelle impostazioni.
+- Outlook per Windows: un pulsante sposta il messaggio nella posta indesiderata.
 
 ### 0.3.7
 

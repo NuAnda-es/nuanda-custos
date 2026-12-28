@@ -1,5 +1,12 @@
 # Novedades de NuAnda Custos
 
+## 0.3.8
+
+- Aviso «Probable spam», separado del riesgo de fraude y con los motivos.
+- Los boletines que cumplen las normas no se marcan como spam.
+- Con «No es spam», Custos deja de avisar sobre ese remitente. La lista está en los ajustes.
+- Outlook para Windows: un botón mueve el mensaje a la carpeta de correo no deseado.
+
 ## 0.3.7
 
 - Custos se actualiza desde el propio programa: te avisa cuando hay una versión nueva y la instala cuando tú se lo dices. Si tienes la 0.3.0, instala esta versión a mano por última vez.
