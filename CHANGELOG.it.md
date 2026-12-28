@@ -1,5 +1,10 @@
 # Novità di NuAnda Custos
 
+## 0.4.0
+
+- Outlook per Windows: elimini un’email con un solo clic, senza conferma. Il pulsante è in alto nel pannello, sotto gli avvisi di rischio e nella finestra che avvisa di un’email pericolosa.
+- L’email non resta nella posta eliminata. Con Microsoft 365 il server può conservarla ancora per qualche giorno.
+
 ## 0.3.9
 
 - L’esito del controllo antispam si vede sempre, e la pagina «Antispam» ne mostra i dettagli.

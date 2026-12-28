@@ -1,5 +1,10 @@
 # Novedades de NuAnda Custos
 
+## 0.4.0
+
+- Outlook para Windows: eliminas un correo con un solo clic, sin confirmación. El botón está en la parte superior del panel, bajo los avisos de riesgo y en la ventana que avisa de un correo peligroso.
+- El correo no se queda en la carpeta de elementos eliminados. Con Microsoft 365, el servidor puede conservarlo unos días más.
+
 ## 0.3.9
 
 - El resultado del control antispam se ve siempre, y la página «Antispam» muestra los detalles.

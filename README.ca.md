@@ -134,7 +134,12 @@ No. El desenvolupa NuAnda i funciona amb l'Outlook. Microsoft i Outlook són mar
 
 ## Novetats
 
-**Versió actual: 0.3.9.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+**Versió actual: 0.4.0.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 0.4.0
+
+- Outlook per a Windows: elimines un correu amb un sol clic, sense confirmació. El botó és a la part superior del tauler, sota els avisos de risc i a la finestra que avisa d’un correu perillós.
+- El correu no es queda a la carpeta d’elements suprimits. Amb Microsoft 365, el servidor el pot conservar uns dies més.
 
 ### 0.3.9
 
@@ -147,13 +152,6 @@ No. El desenvolupa NuAnda i funciona amb l'Outlook. Microsoft i Outlook són mar
 - Els butlletins que compleixen les normes no es marquen com a correu brossa.
 - Amb «No és brossa», Custos deixa d’avisar sobre aquest remitent. La llista és a la configuració.
 - Outlook per a Windows: un botó mou el missatge a la carpeta de correu brossa.
-
-### 0.3.7
-
-- Custos s’actualitza des del mateix programa: t’avisa quan hi ha una versió nova i la instal·la quan tu li ho dius. Si tens la 0.3.0, instal·la aquesta versió a mà per última vegada.
-- Menys falses alarmes en butlletins, notícies que esmenten una marca, reenviaments d’amics i comandes de la teva botiga en línia.
-- Reconeix millor les multes falses i les suplantacions d’organismes públics.
-- Outlook per a Windows: els correus normals ja no surten en vermell, i les teves regles de color es conserven.
 
 ## Has trobat un error o vols una funció?
 

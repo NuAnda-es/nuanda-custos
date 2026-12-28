@@ -134,7 +134,12 @@ No. Lo desarrolla NuAnda y funciona con Outlook. Microsoft y Outlook son marcas 
 
 ## Novedades
 
-**Versión actual: 0.3.9.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+**Versión actual: 0.4.0.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+
+### 0.4.0
+
+- Outlook para Windows: eliminas un correo con un solo clic, sin confirmación. El botón está en la parte superior del panel, bajo los avisos de riesgo y en la ventana que avisa de un correo peligroso.
+- El correo no se queda en la carpeta de elementos eliminados. Con Microsoft 365, el servidor puede conservarlo unos días más.
 
 ### 0.3.9
 
@@ -147,13 +152,6 @@ No. Lo desarrolla NuAnda y funciona con Outlook. Microsoft y Outlook son marcas 
 - Los boletines que cumplen las normas no se marcan como spam.
 - Con «No es spam», Custos deja de avisar sobre ese remitente. La lista está en los ajustes.
 - Outlook para Windows: un botón mueve el mensaje a la carpeta de correo no deseado.
-
-### 0.3.7
-
-- Custos se actualiza desde el propio programa: te avisa cuando hay una versión nueva y la instala cuando tú se lo dices. Si tienes la 0.3.0, instala esta versión a mano por última vez.
-- Menos falsas alarmas en boletines, noticias que nombran una marca, reenvíos de amigos y pedidos de tu tienda online.
-- Reconoce mejor las multas falsas y las suplantaciones de organismos públicos.
-- Outlook para Windows: los correos normales ya no aparecen en rojo, y tus propias reglas de color se conservan.
 
 ## ¿Has encontrado un error o quieres una función?
 

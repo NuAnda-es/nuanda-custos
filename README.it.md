@@ -134,7 +134,12 @@ No. Lo sviluppa NuAnda e funziona con Outlook. Microsoft e Outlook sono marchi d
 
 ## Novità
 
-**Versione attuale: 0.3.9.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+**Versione attuale: 0.4.0.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+
+### 0.4.0
+
+- Outlook per Windows: elimini un’email con un solo clic, senza conferma. Il pulsante è in alto nel pannello, sotto gli avvisi di rischio e nella finestra che avvisa di un’email pericolosa.
+- L’email non resta nella posta eliminata. Con Microsoft 365 il server può conservarla ancora per qualche giorno.
 
 ### 0.3.9
 
@@ -147,13 +152,6 @@ No. Lo sviluppa NuAnda e funziona con Outlook. Microsoft e Outlook sono marchi d
 - Le newsletter in regola non vengono segnalate come spam.
 - Con «Non è spam» Custos non segnala più quel mittente. L’elenco è nelle impostazioni.
 - Outlook per Windows: un pulsante sposta il messaggio nella posta indesiderata.
-
-### 0.3.7
-
-- Custos si aggiorna dal programma: ti avvisa quando c’è una versione nuova e la installa quando glielo dici tu. Se hai la 0.3.0, installa questa versione a mano per l’ultima volta.
-- Meno falsi allarmi su newsletter, notizie che nominano un marchio, inoltri di amici e ordini del tuo negozio online.
-- Riconosce meglio le multe finte e le email che imitano gli uffici pubblici.
-- Outlook per Windows: le email normali non diventano più rosse, e le tue regole di colore restano.
 
 ## Hai trovato un errore o vuoi una funzione?
 

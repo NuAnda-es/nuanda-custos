@@ -1,5 +1,10 @@
 # Novetats de NuAnda Custos
 
+## 0.4.0
+
+- Outlook per a Windows: elimines un correu amb un sol clic, sense confirmació. El botó és a la part superior del tauler, sota els avisos de risc i a la finestra que avisa d’un correu perillós.
+- El correu no es queda a la carpeta d’elements suprimits. Amb Microsoft 365, el servidor el pot conservar uns dies més.
+
 ## 0.3.9
 
 - El resultat del control antispam es veu sempre, i la pàgina «Antispam» en mostra els detalls.
