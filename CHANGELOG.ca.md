@@ -1,5 +1,11 @@
 # Novetats de NuAnda Custos
 
+## 0.5.0
+
+- Al Mac connectes les teves bústies IMAP i Custos revisa la safata d’entrada de totes, amb un avís quan arriba un correu perillós. Les contrasenyes es desen xifrades al teu Mac.
+- El control continua mentre el programa és obert, també amb la finestra tancada. Les bústies de Microsoft 365 i Outlook.com es revisen amb el complement de l’Outlook.
+- Abans d’actualitzar al Mac, surt de Custos amb Cmd+Q.
+
 ## 0.4.0
 
 - Outlook per a Windows: elimines un correu amb un sol clic, sense confirmació. El botó és a la part superior del tauler, sota els avisos de risc i a la finestra que avisa d’un correu perillós.

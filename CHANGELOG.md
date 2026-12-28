@@ -1,5 +1,11 @@
 # Novedades de NuAnda Custos
 
+## 0.5.0
+
+- En el Mac conectas tus buzones IMAP y Custos revisa la bandeja de entrada de todos, con un aviso cuando llega un correo peligroso. Las contraseñas se guardan cifradas en tu Mac.
+- El control sigue mientras el programa está abierto, también con la ventana cerrada. Los buzones de Microsoft 365 y Outlook.com se revisan con el complemento de Outlook.
+- Antes de actualizar en el Mac, sal de Custos con Cmd+Q.
+
 ## 0.4.0
 
 - Outlook para Windows: eliminas un correo con un solo clic, sin confirmación. El botón está en la parte superior del panel, bajo los avisos de riesgo y en la ventana que avisa de un correo peligroso.

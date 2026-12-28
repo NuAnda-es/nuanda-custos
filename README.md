@@ -49,7 +49,7 @@ Si tú sabes que un remitente es de fiar, puedes indicarlo y Custos lo tiene en 
 - **Outlook clásico para Windows.** Se instala un programa. Revisa los correos cuando llegan y antes de enviarlos, con cualquier cuenta que tengas en Outlook.
 - **Outlook web, el nuevo Outlook y Outlook para Mac.** Se añade como complemento. Revisa el correo que tienes abierto, en buzones de Microsoft 365 y Outlook.com.
 - **Outlook para Android.** Es el mismo complemento: lo añades en Outlook web y, a los pocos minutos, aparece en el teléfono con el mismo buzón de Microsoft 365 u Outlook.com. Abre el correo, toca los tres puntos y elige «Comprobar con Custos».
-- **Programa para Mac.** Va aparte y abre los correos guardados como archivos .eml. Necesita un Mac con procesador Apple (M1 o posterior) y macOS 13 o posterior.
+- **Programa para Mac.** Va aparte. Conectas tus buzones IMAP y, mientras está abierto, revisa la bandeja de entrada de todos y te avisa cuando llega un correo peligroso. También abre correos guardados como archivos .eml. Los buzones de Microsoft 365 y Outlook.com no se conectan aquí: para ellos se usa el complemento, buzón por buzón. Necesita un Mac con procesador Apple (M1 o posterior) y macOS 13 o posterior.
 
 Está en español, catalán, italiano e inglés.
 
@@ -68,7 +68,7 @@ Ninguna herramienta reconoce todos los engaños, y conviene decirlo claro:
 
 - Un riesgo bajo no es una garantía. Si algo no te cuadra, confirma por teléfono.
 - No sustituye al antivirus ni a las copias de seguridad.
-- En Outlook web, el nuevo Outlook, Mac y Android, el control empieza cuando abres el panel: no revisa el buzón por su cuenta.
+- En Outlook web, el nuevo Outlook, Outlook para Mac y Outlook para Android, el control empieza cuando abres el panel: no revisa el buzón por su cuenta.
 - En Outlook para Android no comprueba la autenticación del remitente (SPF, DKIM y DMARC), y puede que tampoco los adjuntos ni los códigos QR. Custos te dice qué no ha podido revisar: antes de pagar, comprueba ese correo en el ordenador.
 - El texto dentro de las imágenes se lee con un modelo en inglés, así que puede fallar con acentos y letras especiales.
 
@@ -100,7 +100,7 @@ Windows, macOS, Android, Web
 ## Preguntas frecuentes
 
 **¿Funciona con Gmail u otros correos?**  
-En Outlook clásico para Windows, sí: revisa cualquier cuenta que tengas configurada. En Outlook web, el nuevo Outlook, Outlook para Mac y Outlook para Android funciona solo con buzones de Microsoft: Microsoft 365 y Outlook.com, también Hotmail, Live y MSN. En esas versiones no revisa cuentas de Gmail ni otras que hayas añadido a Outlook.
+En Outlook clásico para Windows, sí: revisa cualquier cuenta que tengas configurada. En Outlook web, el nuevo Outlook, Outlook para Mac y Outlook para Android funciona solo con buzones de Microsoft: Microsoft 365 y Outlook.com, también Hotmail, Live y MSN. En esas versiones no revisa cuentas de Gmail ni otras que hayas añadido a Outlook. En el Mac puedes conectar esas otras cuentas por IMAP en el programa aparte; Gmail, iCloud y Yahoo piden una contraseña de aplicación.
 
 **¿Puedo usar Custos en el móvil?**  
 Sí, en Outlook para Android. No es una aplicación aparte: es el complemento que añades en Outlook web, y usa la misma licencia del buzón. Las cuentas que apruebas en el ordenador no aparecen en el teléfono, porque se guardan en cada dispositivo.
@@ -134,7 +134,13 @@ No. Lo desarrolla NuAnda y funciona con Outlook. Microsoft y Outlook son marcas 
 
 ## Novedades
 
-**Versión actual: 0.4.0.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+**Versión actual: 0.5.0.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+
+### 0.5.0
+
+- En el Mac conectas tus buzones IMAP y Custos revisa la bandeja de entrada de todos, con un aviso cuando llega un correo peligroso. Las contraseñas se guardan cifradas en tu Mac.
+- El control sigue mientras el programa está abierto, también con la ventana cerrada. Los buzones de Microsoft 365 y Outlook.com se revisan con el complemento de Outlook.
+- Antes de actualizar en el Mac, sal de Custos con Cmd+Q.
 
 ### 0.4.0
 
@@ -145,13 +151,6 @@ No. Lo desarrolla NuAnda y funciona con Outlook. Microsoft y Outlook son marcas 
 
 - El resultado del control antispam se ve siempre, y la página «Antispam» muestra los detalles.
 - Outlook para Windows: puedes eliminar el correo abierto sin que se quede en la papelera. Custos te pide antes una confirmación. Con Microsoft 365, el servidor puede conservarlo unos días más.
-
-### 0.3.8
-
-- Aviso «Probable spam», separado del riesgo de fraude y con los motivos.
-- Los boletines que cumplen las normas no se marcan como spam.
-- Con «No es spam», Custos deja de avisar sobre ese remitente. La lista está en los ajustes.
-- Outlook para Windows: un botón mueve el mensaje a la carpeta de correo no deseado.
 
 ## ¿Has encontrado un error o quieres una función?
 

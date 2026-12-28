@@ -49,7 +49,7 @@ Se sai che un mittente è affidabile, puoi indicarlo e Custos ne tiene conto.
 - **Outlook classico per Windows.** Si installa un programma. Controlla le email quando arrivano e prima dell'invio, con qualsiasi account che hai in Outlook.
 - **Outlook sul web, nuovo Outlook e Outlook per Mac.** Si aggiunge come componente. Controlla l'email aperta, nelle caselle Microsoft 365 e Outlook.com.
 - **Outlook per Android.** È lo stesso componente: lo aggiungi in Outlook sul web e dopo qualche minuto compare sul telefono, con la stessa casella Microsoft 365 o Outlook.com. Apri l'email, tocca i tre puntini e scegli «Controlla con Custos».
-- **Programma per Mac.** È a parte e apre le email salvate come file .eml. Serve un Mac con processore Apple (M1 o successivo) e macOS 13 o successivo.
+- **Programma per Mac.** È a parte. Colleghi le tue caselle IMAP e, finché è aperto, controlla la posta in arrivo di tutte e ti avvisa quando arriva un'email pericolosa. Apre anche le email salvate come file .eml. Le caselle Microsoft 365 e Outlook.com non si collegano qui: per quelle si usa il componente, casella per casella. Serve un Mac con processore Apple (M1 o successivo) e macOS 13 o successivo.
 
 È in italiano, spagnolo, catalano e inglese.
 
@@ -68,7 +68,7 @@ Nessuno strumento riconosce tutte le truffe, ed è giusto dirlo chiaramente:
 
 - Un rischio basso non è una garanzia. Se qualcosa non ti torna, chiedi conferma per telefono.
 - Non sostituisce l'antivirus né le copie di sicurezza.
-- In Outlook sul web, nel nuovo Outlook, su Mac e su Android il controllo parte quando apri il pannello: non controlla la casella da solo.
+- In Outlook sul web, nel nuovo Outlook, in Outlook per Mac e in Outlook per Android il controllo parte quando apri il pannello: non controlla la casella da solo.
 - In Outlook per Android non controlla l'autenticazione del mittente (SPF, DKIM e DMARC), e può non riuscire a controllare gli allegati e i codici QR. Custos ti dice che cosa non ha potuto verificare: prima di pagare, controlla quell'email sul computer.
 - Il testo dentro le immagini si legge con un modello in inglese, quindi può sbagliare con gli accenti e le lettere speciali.
 
@@ -100,7 +100,7 @@ Windows, macOS, Android, Web
 ## Domande frequenti
 
 **Funziona con Gmail o altre caselle?**  
-In Outlook classico per Windows, sì: controlla qualsiasi account configurato. In Outlook sul web, nel nuovo Outlook, in Outlook per Mac e in Outlook per Android funziona solo con le caselle Microsoft: Microsoft 365 e Outlook.com, anche Hotmail, Live e MSN. In queste versioni non controlla gli account Gmail né gli altri che hai aggiunto a Outlook.
+In Outlook classico per Windows, sì: controlla qualsiasi account configurato. In Outlook sul web, nel nuovo Outlook, in Outlook per Mac e in Outlook per Android funziona solo con le caselle Microsoft: Microsoft 365 e Outlook.com, anche Hotmail, Live e MSN. In queste versioni non controlla gli account Gmail né gli altri che hai aggiunto a Outlook. Sul Mac puoi collegare questi altri account via IMAP nel programma a parte; Gmail, iCloud e Yahoo chiedono una password per le app.
 
 **Posso usare Custos sul telefono?**  
 Sì, in Outlook per Android. Non è un'app a parte: è il componente che aggiungi in Outlook sul web, e usa la stessa licenza della casella. I conti che approvi sul computer non compaiono sul telefono, perché restano salvati su ogni dispositivo.
@@ -134,7 +134,13 @@ No. Lo sviluppa NuAnda e funziona con Outlook. Microsoft e Outlook sono marchi d
 
 ## Novità
 
-**Versione attuale: 0.4.0.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+**Versione attuale: 0.5.0.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+
+### 0.5.0
+
+- Sul Mac colleghi le tue caselle IMAP e Custos controlla la posta in arrivo di tutte, con un avviso quando arriva un’email pericolosa. Le password restano cifrate sul tuo Mac.
+- Il controllo continua finché il programma è aperto, anche con la finestra chiusa. Le caselle Microsoft 365 e Outlook.com si controllano con il componente di Outlook.
+- Prima di aggiornare sul Mac, esci da Custos con Cmd+Q.
 
 ### 0.4.0
 
@@ -145,13 +151,6 @@ No. Lo sviluppa NuAnda e funziona con Outlook. Microsoft e Outlook sono marchi d
 
 - L’esito del controllo antispam si vede sempre, e la pagina «Antispam» ne mostra i dettagli.
 - Outlook per Windows: puoi eliminare l’email aperta senza che resti nel cestino. Custos ti chiede prima una conferma. Con Microsoft 365 il server può conservarla ancora per qualche giorno.
-
-### 0.3.8
-
-- Avviso «Probabile spam», separato dal rischio di frode e con i motivi.
-- Le newsletter in regola non vengono segnalate come spam.
-- Con «Non è spam» Custos non segnala più quel mittente. L’elenco è nelle impostazioni.
-- Outlook per Windows: un pulsante sposta il messaggio nella posta indesiderata.
 
 ## Hai trovato un errore o vuoi una funzione?
 

@@ -49,7 +49,7 @@ Si saps que un remitent és de confiança, ho pots indicar i Custos ho té en co
 - **Outlook clàssic per a Windows.** S'instal·la un programa. Revisa els correus quan arriben i abans d'enviar-los, amb qualsevol compte que tinguis a l'Outlook.
 - **Outlook web, el nou Outlook i l'Outlook per a Mac.** S'afegeix com a complement. Revisa el correu que tens obert, en bústies de Microsoft 365 i Outlook.com.
 - **Outlook per a Android.** És el mateix complement: l'afegeixes a l'Outlook web i, al cap d'uns minuts, apareix al telèfon amb la mateixa bústia de Microsoft 365 o Outlook.com. Obre el correu, toca els tres punts i tria «Comprova amb Custos».
-- **Programa per a Mac.** Va a part i obre els correus desats com a fitxers .eml. Necessita un Mac amb processador Apple (M1 o posterior) i macOS 13 o posterior.
+- **Programa per a Mac.** Va a part. Connectes les teves bústies IMAP i, mentre és obert, revisa la safata d'entrada de totes i t'avisa quan arriba un correu perillós. També obre correus desats com a fitxers .eml. Les bústies de Microsoft 365 i Outlook.com no s'hi connecten: per a aquestes es fa servir el complement, bústia per bústia. Necessita un Mac amb processador Apple (M1 o posterior) i macOS 13 o posterior.
 
 Està en català, castellà, italià i anglès.
 
@@ -68,7 +68,7 @@ Cap eina reconeix tots els enganys, i convé dir-ho clar:
 
 - Un risc baix no és cap garantia. Si alguna cosa no et quadra, confirma-ho per telèfon.
 - No substitueix l'antivirus ni les còpies de seguretat.
-- A l'Outlook web, al nou Outlook, al Mac i a l'Android, el control comença quan obres el tauler: no revisa la bústia pel seu compte.
+- A l'Outlook web, al nou Outlook, a l'Outlook per a Mac i a l'Outlook per a Android, el control comença quan obres el tauler: no revisa la bústia pel seu compte.
 - A l'Outlook per a Android no comprova l'autenticació del remitent (SPF, DKIM i DMARC), i és possible que tampoc els adjunts ni els codis QR. Custos et diu què no ha pogut revisar: abans de pagar, comprova aquell correu a l'ordinador.
 - El text de dins de les imatges es llegeix amb un model en anglès; per això pot fallar amb accents i lletres especials.
 
@@ -100,7 +100,7 @@ Windows, macOS, Android, Web
 ## Preguntes freqüents
 
 **Funciona amb Gmail o altres correus?**  
-A l'Outlook clàssic per a Windows, sí: revisa qualsevol compte que hi tinguis configurat. A l'Outlook web, al nou Outlook, a l'Outlook per a Mac i a l'Outlook per a Android funciona només amb bústies de Microsoft: Microsoft 365 i Outlook.com, també Hotmail, Live i MSN. En aquestes versions no revisa comptes de Gmail ni d'altres que hagis afegit a l'Outlook.
+A l'Outlook clàssic per a Windows, sí: revisa qualsevol compte que hi tinguis configurat. A l'Outlook web, al nou Outlook, a l'Outlook per a Mac i a l'Outlook per a Android funciona només amb bústies de Microsoft: Microsoft 365 i Outlook.com, també Hotmail, Live i MSN. En aquestes versions no revisa comptes de Gmail ni d'altres que hagis afegit a l'Outlook. Al Mac pots connectar aquests altres comptes per IMAP al programa a part; Gmail, iCloud i Yahoo demanen una contrasenya d'aplicació.
 
 **Puc fer servir Custos al mòbil?**  
 Sí, a l'Outlook per a Android. No és una aplicació a part: és el complement que afegeixes a l'Outlook web, i fa servir la mateixa llicència de la bústia. Els comptes que aproves a l'ordinador no apareixen al telèfon, perquè es desen a cada dispositiu.
@@ -134,7 +134,13 @@ No. El desenvolupa NuAnda i funciona amb l'Outlook. Microsoft i Outlook són mar
 
 ## Novetats
 
-**Versió actual: 0.4.0.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+**Versió actual: 0.5.0.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 0.5.0
+
+- Al Mac connectes les teves bústies IMAP i Custos revisa la safata d’entrada de totes, amb un avís quan arriba un correu perillós. Les contrasenyes es desen xifrades al teu Mac.
+- El control continua mentre el programa és obert, també amb la finestra tancada. Les bústies de Microsoft 365 i Outlook.com es revisen amb el complement de l’Outlook.
+- Abans d’actualitzar al Mac, surt de Custos amb Cmd+Q.
 
 ### 0.4.0
 
@@ -145,13 +151,6 @@ No. El desenvolupa NuAnda i funciona amb l'Outlook. Microsoft i Outlook són mar
 
 - El resultat del control antispam es veu sempre, i la pàgina «Antispam» en mostra els detalls.
 - Outlook per a Windows: pots eliminar el correu obert sense que es quedi a la paperera. Custos et demana abans una confirmació. Amb Microsoft 365, el servidor el pot conservar uns dies més.
-
-### 0.3.8
-
-- Avís «Probable correu brossa», separat del risc de frau i amb els motius.
-- Els butlletins que compleixen les normes no es marquen com a correu brossa.
-- Amb «No és brossa», Custos deixa d’avisar sobre aquest remitent. La llista és a la configuració.
-- Outlook per a Windows: un botó mou el missatge a la carpeta de correu brossa.
 
 ## Has trobat un error o vols una funció?
 

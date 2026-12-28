@@ -1,5 +1,11 @@
 # Novità di NuAnda Custos
 
+## 0.5.0
+
+- Sul Mac colleghi le tue caselle IMAP e Custos controlla la posta in arrivo di tutte, con un avviso quando arriva un’email pericolosa. Le password restano cifrate sul tuo Mac.
+- Il controllo continua finché il programma è aperto, anche con la finestra chiusa. Le caselle Microsoft 365 e Outlook.com si controllano con il componente di Outlook.
+- Prima di aggiornare sul Mac, esci da Custos con Cmd+Q.
+
 ## 0.4.0
 
 - Outlook per Windows: elimini un’email con un solo clic, senza conferma. Il pulsante è in alto nel pannello, sotto gli avvisi di rischio e nella finestra che avvisa di un’email pericolosa.
