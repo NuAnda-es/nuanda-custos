@@ -1,5 +1,10 @@
 # Novità di NuAnda Custos
 
+## 0.3.9
+
+- L’esito del controllo antispam si vede sempre, e la pagina «Antispam» ne mostra i dettagli.
+- Outlook per Windows: puoi eliminare l’email aperta senza che resti nel cestino. Custos ti chiede prima una conferma. Con Microsoft 365 il server può conservarla ancora per qualche giorno.
+
 ## 0.3.8
 
 - Avviso «Probabile spam», separato dal rischio di frode e con i motivi.

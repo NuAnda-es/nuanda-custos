@@ -1,5 +1,10 @@
 # Novedades de NuAnda Custos
 
+## 0.3.9
+
+- El resultado del control antispam se ve siempre, y la página «Antispam» muestra los detalles.
+- Outlook para Windows: puedes eliminar el correo abierto sin que se quede en la papelera. Custos te pide antes una confirmación. Con Microsoft 365, el servidor puede conservarlo unos días más.
+
 ## 0.3.8
 
 - Aviso «Probable spam», separado del riesgo de fraude y con los motivos.

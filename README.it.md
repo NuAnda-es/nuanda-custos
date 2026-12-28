@@ -134,7 +134,12 @@ No. Lo sviluppa NuAnda e funziona con Outlook. Microsoft e Outlook sono marchi d
 
 ## Novità
 
-**Versione attuale: 0.3.8.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+**Versione attuale: 0.3.9.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+
+### 0.3.9
+
+- L’esito del controllo antispam si vede sempre, e la pagina «Antispam» ne mostra i dettagli.
+- Outlook per Windows: puoi eliminare l’email aperta senza che resti nel cestino. Custos ti chiede prima una conferma. Con Microsoft 365 il server può conservarla ancora per qualche giorno.
 
 ### 0.3.8
 
@@ -149,13 +154,6 @@ No. Lo sviluppa NuAnda e funziona con Outlook. Microsoft e Outlook sono marchi d
 - Meno falsi allarmi su newsletter, notizie che nominano un marchio, inoltri di amici e ordini del tuo negozio online.
 - Riconosce meglio le multe finte e le email che imitano gli uffici pubblici.
 - Outlook per Windows: le email normali non diventano più rosse, e le tue regole di colore restano.
-
-### 0.3.0
-
-- Prima versione pubblica per Outlook classico, il nuovo Outlook, Outlook sul web e Outlook per Mac.
-- Si attiva con un codice di licenza, che scrivi una sola volta nella pagina «Licenza».
-- Le impostazioni e i conti approvati restano quando aggiorni.
-- Se il corpo dell'email o gli allegati non si possono leggere, Custos avvisa che il controllo è incompleto.
 
 ## Hai trovato un errore o vuoi una funzione?
 

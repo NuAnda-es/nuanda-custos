@@ -134,7 +134,12 @@ No. Lo desarrolla NuAnda y funciona con Outlook. Microsoft y Outlook son marcas 
 
 ## Novedades
 
-**Versión actual: 0.3.8.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+**Versión actual: 0.3.9.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+
+### 0.3.9
+
+- El resultado del control antispam se ve siempre, y la página «Antispam» muestra los detalles.
+- Outlook para Windows: puedes eliminar el correo abierto sin que se quede en la papelera. Custos te pide antes una confirmación. Con Microsoft 365, el servidor puede conservarlo unos días más.
 
 ### 0.3.8
 
@@ -149,13 +154,6 @@ No. Lo desarrolla NuAnda y funciona con Outlook. Microsoft y Outlook son marcas 
 - Menos falsas alarmas en boletines, noticias que nombran una marca, reenvíos de amigos y pedidos de tu tienda online.
 - Reconoce mejor las multas falsas y las suplantaciones de organismos públicos.
 - Outlook para Windows: los correos normales ya no aparecen en rojo, y tus propias reglas de color se conservan.
-
-### 0.3.0
-
-- Primera versión pública para Outlook clásico, el nuevo Outlook, Outlook web y Outlook para Mac.
-- Se activa con un código de licencia, que escribes una sola vez en la página «Licencia».
-- Los ajustes y las cuentas aprobadas se conservan al actualizar.
-- Si no se puede leer el cuerpo del correo o los adjuntos, Custos avisa de que la comprobación está incompleta.
 
 ## ¿Has encontrado un error o quieres una función?
 

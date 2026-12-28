@@ -134,7 +134,12 @@ No. El desenvolupa NuAnda i funciona amb l'Outlook. Microsoft i Outlook són mar
 
 ## Novetats
 
-**Versió actual: 0.3.8.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+**Versió actual: 0.3.9.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 0.3.9
+
+- El resultat del control antispam es veu sempre, i la pàgina «Antispam» en mostra els detalls.
+- Outlook per a Windows: pots eliminar el correu obert sense que es quedi a la paperera. Custos et demana abans una confirmació. Amb Microsoft 365, el servidor el pot conservar uns dies més.
 
 ### 0.3.8
 
@@ -149,13 +154,6 @@ No. El desenvolupa NuAnda i funciona amb l'Outlook. Microsoft i Outlook són mar
 - Menys falses alarmes en butlletins, notícies que esmenten una marca, reenviaments d’amics i comandes de la teva botiga en línia.
 - Reconeix millor les multes falses i les suplantacions d’organismes públics.
 - Outlook per a Windows: els correus normals ja no surten en vermell, i les teves regles de color es conserven.
-
-### 0.3.0
-
-- Primera versió pública per a l'Outlook clàssic, el nou Outlook, l'Outlook web i l'Outlook per a Mac.
-- S'activa amb un codi de llicència, que escrius una sola vegada a la pàgina «Llicència».
-- La configuració i els comptes aprovats es conserven quan actualitzes.
-- Si no es pot llegir el cos del correu o els adjunts, Custos avisa que la comprovació és incompleta.
 
 ## Has trobat un error o vols una funció?
 
