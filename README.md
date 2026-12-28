@@ -51,6 +51,15 @@ Si tú sabes que un remitente es de fiar, puedes indicarlo y Custos lo tiene en 
 - **Outlook para Android.** Es el mismo complemento: lo añades en Outlook web y, a los pocos minutos, aparece en el teléfono con el mismo buzón de Microsoft 365 u Outlook.com. Abre el correo, toca los tres puntos y elige «Comprobar con Custos».
 - **Programa para Mac.** Va aparte. Conectas tus buzones IMAP y, mientras está abierto, revisa la bandeja de entrada de todos y te avisa cuando llega un correo peligroso. También abre correos guardados como archivos .eml. Los buzones de Microsoft 365 y Outlook.com no se conectan aquí: para ellos se usa el complemento, buzón por buzón. Necesita un Mac con procesador Apple (M1 o posterior) y macOS 13 o posterior.
 
+En el programa para Mac, los buzones se conectan así:
+
+1. Abre **NuAnda Custos** desde la carpeta Aplicaciones, no desde Outlook: es un programa aparte.
+2. Pulsa **«Conectar tus buzones»**.
+3. Escribe la dirección y la contraseña del buzón y pulsa **«Conectar»**. Gmail, iCloud y Yahoo piden una contraseña de aplicación.
+4. Para los demás buzones, pulsa **«+ Añadir cuenta»** en la columna de la izquierda.
+
+Los correos aparecen solos: primero los últimos 60 de cada buzón y después los nuevos, con una comprobación cada minuto. Haz clic en un correo para ver el resultado.
+
 Está en español, catalán, italiano e inglés.
 
 ## Cómo empezar en cinco minutos

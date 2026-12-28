@@ -51,6 +51,15 @@ Si saps que un remitent és de confiança, ho pots indicar i Custos ho té en co
 - **Outlook per a Android.** És el mateix complement: l'afegeixes a l'Outlook web i, al cap d'uns minuts, apareix al telèfon amb la mateixa bústia de Microsoft 365 o Outlook.com. Obre el correu, toca els tres punts i tria «Comprova amb Custos».
 - **Programa per a Mac.** Va a part. Connectes les teves bústies IMAP i, mentre és obert, revisa la safata d'entrada de totes i t'avisa quan arriba un correu perillós. També obre correus desats com a fitxers .eml. Les bústies de Microsoft 365 i Outlook.com no s'hi connecten: per a aquestes es fa servir el complement, bústia per bústia. Necessita un Mac amb processador Apple (M1 o posterior) i macOS 13 o posterior.
 
+Al programa per a Mac, les bústies es connecten així:
+
+1. Obre **NuAnda Custos** des de la carpeta Aplicacions, no des de l’Outlook: és un programa a part.
+2. Prem **«Connecta les teves bústies»**.
+3. Escriu l’adreça i la contrasenya de la bústia i prem **«Connecta»**. Gmail, iCloud i Yahoo demanen una contrasenya d’aplicació.
+4. Per a les altres bústies, prem **«+ Afegeix un compte»** a la columna de l’esquerra.
+
+Els correus apareixen sols: primer els últims 60 de cada bústia i després els nous, amb una comprovació cada minut. Fes clic en un correu per veure’n el resultat.
+
 Està en català, castellà, italià i anglès.
 
 ## Com començar en cinc minuts

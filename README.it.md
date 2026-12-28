@@ -51,6 +51,15 @@ Se sai che un mittente è affidabile, puoi indicarlo e Custos ne tiene conto.
 - **Outlook per Android.** È lo stesso componente: lo aggiungi in Outlook sul web e dopo qualche minuto compare sul telefono, con la stessa casella Microsoft 365 o Outlook.com. Apri l'email, tocca i tre puntini e scegli «Controlla con Custos».
 - **Programma per Mac.** È a parte. Colleghi le tue caselle IMAP e, finché è aperto, controlla la posta in arrivo di tutte e ti avvisa quando arriva un'email pericolosa. Apre anche le email salvate come file .eml. Le caselle Microsoft 365 e Outlook.com non si collegano qui: per quelle si usa il componente, casella per casella. Serve un Mac con processore Apple (M1 o successivo) e macOS 13 o successivo.
 
+Nel programma per Mac le caselle si collegano così:
+
+1. Apri **NuAnda Custos** dalla cartella Applicazioni, non da Outlook: è un programma a parte.
+2. Premi **«Collega le tue caselle»**.
+3. Scrivi l’indirizzo e la password della casella, poi premi **«Collega»**. Gmail, iCloud e Yahoo chiedono una password per le app.
+4. Per le altre caselle premi **«+ Aggiungi account»** nella colonna a sinistra.
+
+Le email compaiono da sole: prima le ultime 60 di ogni casella, poi le nuove, con un controllo ogni minuto. Clicca su un’email per vedere il risultato.
+
 È in italiano, spagnolo, catalano e inglese.
 
 ## Come iniziare in cinque minuti
