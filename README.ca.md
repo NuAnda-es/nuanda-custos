@@ -134,7 +134,14 @@ No. El desenvolupa NuAnda i funciona amb l'Outlook. Microsoft i Outlook són mar
 
 ## Novetats
 
-**Versió actual: 0.3.0.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+**Versió actual: 0.3.7.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 0.3.7
+
+- Custos s’actualitza des del mateix programa: t’avisa quan hi ha una versió nova i la instal·la quan tu li ho dius. Si tens la 0.3.0, instal·la aquesta versió a mà per última vegada.
+- Menys falses alarmes en butlletins, notícies que esmenten una marca, reenviaments d’amics i comandes de la teva botiga en línia.
+- Reconeix millor les multes falses i les suplantacions d’organismes públics.
+- Outlook per a Windows: els correus normals ja no surten en vermell, i les teves regles de color es conserven.
 
 ### 0.3.0
 

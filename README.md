@@ -134,7 +134,14 @@ No. Lo desarrolla NuAnda y funciona con Outlook. Microsoft y Outlook son marcas 
 
 ## Novedades
 
-**Versión actual: 0.3.0.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+**Versión actual: 0.3.7.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+
+### 0.3.7
+
+- Custos se actualiza desde el propio programa: te avisa cuando hay una versión nueva y la instala cuando tú se lo dices. Si tienes la 0.3.0, instala esta versión a mano por última vez.
+- Menos falsas alarmas en boletines, noticias que nombran una marca, reenvíos de amigos y pedidos de tu tienda online.
+- Reconoce mejor las multas falsas y las suplantaciones de organismos públicos.
+- Outlook para Windows: los correos normales ya no aparecen en rojo, y tus propias reglas de color se conservan.
 
 ### 0.3.0
 

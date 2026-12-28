@@ -1,5 +1,12 @@
 # Novità di NuAnda Custos
 
+## 0.3.7
+
+- Custos si aggiorna dal programma: ti avvisa quando c’è una versione nuova e la installa quando glielo dici tu. Se hai la 0.3.0, installa questa versione a mano per l’ultima volta.
+- Meno falsi allarmi su newsletter, notizie che nominano un marchio, inoltri di amici e ordini del tuo negozio online.
+- Riconosce meglio le multe finte e le email che imitano gli uffici pubblici.
+- Outlook per Windows: le email normali non diventano più rosse, e le tue regole di colore restano.
+
 ## 0.3.0
 
 - Prima versione pubblica per Outlook classico, il nuovo Outlook, Outlook sul web e Outlook per Mac.
