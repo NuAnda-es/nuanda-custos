@@ -46,7 +46,7 @@ Si tú sabes que un remitente es de fiar, puedes indicarlo y Custos lo tiene en 
 
 ## En qué Outlook funciona
 
-- **Outlook clásico para Windows.** Se instala un programa. Revisa los correos cuando llegan y antes de enviarlos, con cualquier cuenta que tengas en Outlook.
+- **Outlook clásico para Windows.** Se instala un programa. Revisa los correos cuando llegan, con cualquier cuenta que tengas en Outlook.
 - **Outlook web, el nuevo Outlook y Outlook para Mac.** Se añade como complemento. Revisa el correo que tienes abierto, en buzones de Microsoft 365 y Outlook.com.
 - **Outlook para Android.** Es el mismo complemento: lo añades en Outlook web y, a los pocos minutos, aparece en el teléfono con el mismo buzón de Microsoft 365 u Outlook.com. Abre el correo, toca los tres puntos y elige «Comprobar con Custos».
 - **Programa para Mac.** Va aparte. Conectas tus buzones IMAP y, mientras está abierto, revisa la bandeja de entrada de todos y te avisa cuando llega un correo peligroso. También abre correos guardados como archivos .eml. Los buzones de Microsoft 365 y Outlook.com no se conectan aquí: para ellos se usa el complemento, buzón por buzón. Necesita un Mac con procesador Apple (M1 o posterior) y macOS 13 o posterior.
@@ -143,7 +143,12 @@ No. Lo desarrolla NuAnda y funciona con Outlook. Microsoft y Outlook son marcas 
 
 ## Novedades
 
-**Versión actual: 0.5.0.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+**Versión actual: 0.5.1.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+
+### 0.5.1
+
+- Custos ya no revisa los correos que envías. En Outlook clásico para Windows, el aviso antes de enviar viene desactivado y puedes activarlo en los ajustes del programa.
+- El antispam se aplica solo a los correos recibidos. Custos sigue detectando a quien se hace pasar por tu dirección.
 
 ### 0.5.0
 
@@ -155,11 +160,6 @@ No. Lo desarrolla NuAnda y funciona con Outlook. Microsoft y Outlook son marcas 
 
 - Outlook para Windows: eliminas un correo con un solo clic, sin confirmación. El botón está en la parte superior del panel, bajo los avisos de riesgo y en la ventana que avisa de un correo peligroso.
 - El correo no se queda en la carpeta de elementos eliminados. Con Microsoft 365, el servidor puede conservarlo unos días más.
-
-### 0.3.9
-
-- El resultado del control antispam se ve siempre, y la página «Antispam» muestra los detalles.
-- Outlook para Windows: puedes eliminar el correo abierto sin que se quede en la papelera. Custos te pide antes una confirmación. Con Microsoft 365, el servidor puede conservarlo unos días más.
 
 ## ¿Has encontrado un error o quieres una función?
 

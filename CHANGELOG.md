@@ -1,5 +1,10 @@
 # Novedades de NuAnda Custos
 
+## 0.5.1
+
+- Custos ya no revisa los correos que envías. En Outlook clásico para Windows, el aviso antes de enviar viene desactivado y puedes activarlo en los ajustes del programa.
+- El antispam se aplica solo a los correos recibidos. Custos sigue detectando a quien se hace pasar por tu dirección.
+
 ## 0.5.0
 
 - En el Mac conectas tus buzones IMAP y Custos revisa la bandeja de entrada de todos, con un aviso cuando llega un correo peligroso. Las contraseñas se guardan cifradas en tu Mac.

@@ -1,5 +1,10 @@
 # Novetats de NuAnda Custos
 
+## 0.5.1
+
+- Custos ja no revisa els correus que envies. A l'Outlook clàssic per a Windows, l'avís abans d'enviar ve desactivat i el pots activar a la configuració del programa.
+- L'antispam s'aplica només als correus rebuts. Custos continua detectant qui es fa passar per la teva adreça.
+
 ## 0.5.0
 
 - Al Mac connectes les teves bústies IMAP i Custos revisa la safata d’entrada de totes, amb un avís quan arriba un correu perillós. Les contrasenyes es desen xifrades al teu Mac.

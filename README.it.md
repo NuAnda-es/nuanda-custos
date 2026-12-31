@@ -46,7 +46,7 @@ Se sai che un mittente è affidabile, puoi indicarlo e Custos ne tiene conto.
 
 ## Con quale Outlook funziona
 
-- **Outlook classico per Windows.** Si installa un programma. Controlla le email quando arrivano e prima dell'invio, con qualsiasi account che hai in Outlook.
+- **Outlook classico per Windows.** Si installa un programma. Controlla le email quando arrivano, con qualsiasi account che hai in Outlook.
 - **Outlook sul web, nuovo Outlook e Outlook per Mac.** Si aggiunge come componente. Controlla l'email aperta, nelle caselle Microsoft 365 e Outlook.com.
 - **Outlook per Android.** È lo stesso componente: lo aggiungi in Outlook sul web e dopo qualche minuto compare sul telefono, con la stessa casella Microsoft 365 o Outlook.com. Apri l'email, tocca i tre puntini e scegli «Controlla con Custos».
 - **Programma per Mac.** È a parte. Colleghi le tue caselle IMAP e, finché è aperto, controlla la posta in arrivo di tutte e ti avvisa quando arriva un'email pericolosa. Apre anche le email salvate come file .eml. Le caselle Microsoft 365 e Outlook.com non si collegano qui: per quelle si usa il componente, casella per casella. Serve un Mac con processore Apple (M1 o successivo) e macOS 13 o successivo.
@@ -143,7 +143,12 @@ No. Lo sviluppa NuAnda e funziona con Outlook. Microsoft e Outlook sono marchi d
 
 ## Novità
 
-**Versione attuale: 0.5.0.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+**Versione attuale: 0.5.1.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+
+### 0.5.1
+
+- Custos non controlla più le email che invii. In Outlook classico per Windows l'avviso prima dell'invio è spento e puoi riaccenderlo nelle impostazioni del programma.
+- L'antispam riguarda solo le email ricevute. Custos continua a riconoscere chi si spaccia per il tuo indirizzo.
 
 ### 0.5.0
 
@@ -155,11 +160,6 @@ No. Lo sviluppa NuAnda e funziona con Outlook. Microsoft e Outlook sono marchi d
 
 - Outlook per Windows: elimini un’email con un solo clic, senza conferma. Il pulsante è in alto nel pannello, sotto gli avvisi di rischio e nella finestra che avvisa di un’email pericolosa.
 - L’email non resta nella posta eliminata. Con Microsoft 365 il server può conservarla ancora per qualche giorno.
-
-### 0.3.9
-
-- L’esito del controllo antispam si vede sempre, e la pagina «Antispam» ne mostra i dettagli.
-- Outlook per Windows: puoi eliminare l’email aperta senza che resti nel cestino. Custos ti chiede prima una conferma. Con Microsoft 365 il server può conservarla ancora per qualche giorno.
 
 ## Hai trovato un errore o vuoi una funzione?
 

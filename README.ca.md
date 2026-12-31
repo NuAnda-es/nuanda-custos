@@ -46,7 +46,7 @@ Si saps que un remitent és de confiança, ho pots indicar i Custos ho té en co
 
 ## Amb quin Outlook funciona
 
-- **Outlook clàssic per a Windows.** S'instal·la un programa. Revisa els correus quan arriben i abans d'enviar-los, amb qualsevol compte que tinguis a l'Outlook.
+- **Outlook clàssic per a Windows.** S'instal·la un programa. Revisa els correus quan arriben, amb qualsevol compte que tinguis a l'Outlook.
 - **Outlook web, el nou Outlook i l'Outlook per a Mac.** S'afegeix com a complement. Revisa el correu que tens obert, en bústies de Microsoft 365 i Outlook.com.
 - **Outlook per a Android.** És el mateix complement: l'afegeixes a l'Outlook web i, al cap d'uns minuts, apareix al telèfon amb la mateixa bústia de Microsoft 365 o Outlook.com. Obre el correu, toca els tres punts i tria «Comprova amb Custos».
 - **Programa per a Mac.** Va a part. Connectes les teves bústies IMAP i, mentre és obert, revisa la safata d'entrada de totes i t'avisa quan arriba un correu perillós. També obre correus desats com a fitxers .eml. Les bústies de Microsoft 365 i Outlook.com no s'hi connecten: per a aquestes es fa servir el complement, bústia per bústia. Necessita un Mac amb processador Apple (M1 o posterior) i macOS 13 o posterior.
@@ -143,7 +143,12 @@ No. El desenvolupa NuAnda i funciona amb l'Outlook. Microsoft i Outlook són mar
 
 ## Novetats
 
-**Versió actual: 0.5.0.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+**Versió actual: 0.5.1.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 0.5.1
+
+- Custos ja no revisa els correus que envies. A l'Outlook clàssic per a Windows, l'avís abans d'enviar ve desactivat i el pots activar a la configuració del programa.
+- L'antispam s'aplica només als correus rebuts. Custos continua detectant qui es fa passar per la teva adreça.
 
 ### 0.5.0
 
@@ -155,11 +160,6 @@ No. El desenvolupa NuAnda i funciona amb l'Outlook. Microsoft i Outlook són mar
 
 - Outlook per a Windows: elimines un correu amb un sol clic, sense confirmació. El botó és a la part superior del tauler, sota els avisos de risc i a la finestra que avisa d’un correu perillós.
 - El correu no es queda a la carpeta d’elements suprimits. Amb Microsoft 365, el servidor el pot conservar uns dies més.
-
-### 0.3.9
-
-- El resultat del control antispam es veu sempre, i la pàgina «Antispam» en mostra els detalls.
-- Outlook per a Windows: pots eliminar el correu obert sense que es quedi a la paperera. Custos et demana abans una confirmació. Amb Microsoft 365, el servidor el pot conservar uns dies més.
 
 ## Has trobat un error o vols una funció?
 

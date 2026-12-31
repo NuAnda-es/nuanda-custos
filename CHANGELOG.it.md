@@ -1,5 +1,10 @@
 # Novità di NuAnda Custos
 
+## 0.5.1
+
+- Custos non controlla più le email che invii. In Outlook classico per Windows l'avviso prima dell'invio è spento e puoi riaccenderlo nelle impostazioni del programma.
+- L'antispam riguarda solo le email ricevute. Custos continua a riconoscere chi si spaccia per il tuo indirizzo.
+
 ## 0.5.0
 
 - Sul Mac colleghi le tue caselle IMAP e Custos controlla la posta in arrivo di tutte, con un avviso quando arriva un’email pericolosa. Le password restano cifrate sul tuo Mac.
